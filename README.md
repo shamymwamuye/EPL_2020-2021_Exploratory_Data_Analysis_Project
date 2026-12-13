@@ -102,11 +102,6 @@ without editing file paths.
 - Goal totals are summed from player rows and do not equal the official league total.
 - `xG` and `xA` are per-90 values; the notebook converts xG to a season total before comparing with goals.
 
-## 🔭 Next steps
-
-- Repeat the analysis on the 2025-26 season using the same columns.
-- Add team-level results (points, goal difference).
-- Build a simple regression model to predict goals from xG, minutes and position.
 
 ## 👤 Author
 
