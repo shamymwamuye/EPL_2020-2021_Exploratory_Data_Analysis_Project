@@ -28,7 +28,7 @@ composition, ages, discipline and how well expected goals (xG) matched real fini
 ## 📂 Repository structure
 
 ```
-epl-2020-21-eda/
+EPL_2020-2021_Exploratory_Data_Analysis_Project/
 ├── data/
 │   └── EPL_20_21.csv          # player-level season statistics
 ├── images/                    # charts exported from the notebook
@@ -79,8 +79,8 @@ The notebook adds engineered columns: `Mins_Per_Match`, `Goals_Per_Match`, `Prim
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/shamymwamuye/epl-2020-21-eda.git
-cd epl-2020-21-eda
+git clone https://github.com/shamymwamuye/EPL_2020-2021_Exploratory_Data_Analysis_Project.git
+cd EPL_2020-2021_Exploratory_Data_Analysis_Project
 
 # 2. (Optional) create a virtual environment
 python -m venv venv
